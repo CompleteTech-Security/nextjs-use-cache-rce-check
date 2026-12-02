@@ -1,0 +1,30 @@
+{
+ "outputs": {
+  "README.md": {
+   "bytes": 15493,
+   "fingerprint": "85257f63a2866e16128bc5de8af8ab6540b29bdd71e27d8b44031dff7d810f23",
+   "repository_id": 1431492496,
+   "sha256": "e2751adcb1c9db92f4f1ccad7cca20096e8e726ad7ae41bb899ca1d0c6b937c2",
+   "staged_description": {
+    "live_description_sha256": "4d7016a2283ec5075f8800ddbba3b5ae8d18bdc106fdbea55bbec562f090df93",
+    "sha256": "8db7b664d0964842622881b57e7aafa3b24fad156a4a1fb363e99ad35f536bf2",
+    "text": "Check reported Next.js cache evidence with the CompleteTech LLC checker."
+   },
+   "tagline_sha256": "18ccf65d463038bd6ec3e6b05c0bce2b779c53c8f1cc718c451d984dc36e8717"
+  },
+  "card.svg": {
+   "bytes": 25183,
+   "fingerprint": "dc31ac33bb435677daa356c5241a5b00aa96e3ce98b266510be08b56a5def27c",
+   "repository_id": 1431492496,
+   "sha256": "c809aecb89395e2d901f1414b5bb53a9ba503bc511ecdd8a09aeb9a6b1ee5d94",
+   "staged_description": {
+    "live_description_sha256": "4d7016a2283ec5075f8800ddbba3b5ae8d18bdc106fdbea55bbec562f090df93",
+    "sha256": "8db7b664d0964842622881b57e7aafa3b24fad156a4a1fb363e99ad35f536bf2",
+    "text": "Check reported Next.js cache evidence with the CompleteTech LLC checker."
+   }
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}

@@ -1,13 +1,28 @@
+<!-- showcase:banner:start -->
 <p align="center">
-  <img src="docs/images/banner.png" alt="next-cache-rce-check by CompleteTech LLC" width="100%">
+  <img src="docs/images/banner.png" alt="nextjs-use-cache-rce-check by CompleteTech LLC" width="100%">
 </p>
+<!-- showcase:banner:end -->
 
+<!-- showcase:nav:start -->
+**CompleteTech Security** · [All checkers](https://github.com/CompleteTech-Security) · [Reference](docs/REFERENCE.md) · [Licensing](LICENSING.md) · [Security](SECURITY.md)
+<!-- showcase:nav:end -->
+
+<!-- showcase:badges:start -->
 <p align="center">
-  <a href="https://github.com/completetech-security/next-cache-rce-check/actions/workflows/tests.yml"><img src="https://github.com/completetech-security/next-cache-rce-check/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
-  <img src="https://img.shields.io/badge/python-3.10%2B-1E3A8A" alt="Python 3.10+">
-  <img src="https://img.shields.io/badge/dependencies-none-067647" alt="No dependencies">
+  <img src="https://img.shields.io/badge/language-Python-1E3A8A" alt="Language Python">
+  <img src="https://img.shields.io/badge/type-CVE%20checker-005ADD" alt="Type CVE checker">
   <a href="LICENSING.md"><img src="https://img.shields.io/badge/license-AGPL--3.0%20%7C%20commercial-64748B" alt="AGPL-3.0 or commercial license"></a>
+  <a href="https://github.com/CompleteTech-Security/nextjs-use-cache-rce-check/actions/workflows/tests.yml"><img src="https://github.com/CompleteTech-Security/nextjs-use-cache-rce-check/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
 </p>
+<!-- showcase:badges:end -->
+
+<!-- showcase:tagline:start -->
+<!-- showcase:tagline:generated sha256=eb2725722866e5239f3e6a8ced8a25aa3d9d25b083dfd44c3aad3bd2c96e622d -->
+<p align="center"><b>Check reported Next.js cache evidence with the CompleteTech LLC checker.</b></p>
+<!-- showcase:tagline:end -->
+
+---
 
 <h1 align="center">next-cache-rce-check</h1>
 
@@ -25,41 +40,7 @@ It never executes project code, invokes a package manager, or contacts the netwo
 
 It follows the conservative reporting and licensing approach of [node2shell-check](https://github.com/completetech-security/node2shell-check) and [php2shell-check](https://github.com/completetech-security/php2shell-check).
 
-## Contents
-
-- [Scope](#scope)
-- [Requirements](#requirements)
-- [Quick start](#quick-start)
-- [Usage](#usage)
-- [Interpreting results](#interpreting-results)
-- [Reports and output](#reports-and-output)
-- [Exit codes and incomplete coverage](#exit-codes-and-incomplete-coverage)
-- [Limitations and bounds](#limitations-and-bounds)
-- [Documentation](#documentation)
-- [Development and provenance](#development-and-provenance)
-- [License](#license)
-
-## Scope
-
-The maintainer advisory identifies **Next.js 16.0.0 through 16.4.0** as affected and **16.4.1** as fixed. Its application conditions are App Router, Cache Components, and a use-cache function that returns multiple typed arrays. The maintainer advises upgrading even when the application does not appear to contain matching functions, and lists no known workaround for affected code. See the [advisory](https://github.com/vercel/next.js/security/advisories/GHSA-673q-mjm6-r5xr) and the [16.4.1 release](https://github.com/vercel/next.js/releases/tag/v16.4.1).
-
-| Release line | Affected (reported) | Fixed in |
-| --- | --- | --- |
-| Next.js 16.0 to 16.4 | 16.0.0 to 16.4.0 | 16.4.1 |
-
-The embedded snapshot was verified **2026-10-23** against the maintainer advisory. No CVE identifier was assigned in the advisory at verification time.
-
-This checker classifies only plain exact versions on the verified 16.0–16.4 release lines. Earlier major versions, prereleases, vendor-qualified versions, and future 16.5+ lines remain `unknown`. It does not establish whether a reported build was released or whether a vendor backport is present.
-
-## Requirements
-
-- Python 3.10 or later on Windows, macOS, or Linux, using only the standard library.
-- Either the standalone `next_cache_rce_check.py` file or a clone of this repository.
-- A local project copy you are authorized to read, or a separately obtained Next.js version string. Paths are local; URLs are not inputs.
-
-No Node.js, package manager, network connection, or third-party package is needed.
-
-## Quick start
+## Quick Start
 
 ```sh
 # Compare a version obtained from your deployed dependency.
@@ -80,7 +61,43 @@ python next_cache_rce_check.py examples/synthetic-project --asset-id synthetic-d
 
 The fixture is artificial and should report `potentially_affected` (see [examples](examples/README.md)). Do not install or deploy it.
 
-## Usage
+## Notes
+
+### Contents
+
+- [Scope](#scope)
+- [Requirements](#requirements)
+- [Quick start](#quick-start)
+- [Usage](#usage)
+- [Interpreting results](#interpreting-results)
+- [Reports and output](#reports-and-output)
+- [Exit codes and incomplete coverage](#exit-codes-and-incomplete-coverage)
+- [Limitations and bounds](#limitations-and-bounds)
+- [Documentation](#documentation)
+- [Development and provenance](#development-and-provenance)
+- [License](#license)
+
+### Scope
+
+The maintainer advisory identifies **Next.js 16.0.0 through 16.4.0** as affected and **16.4.1** as fixed. Its application conditions are App Router, Cache Components, and a use-cache function that returns multiple typed arrays. The maintainer advises upgrading even when the application does not appear to contain matching functions, and lists no known workaround for affected code. See the [advisory](https://github.com/vercel/next.js/security/advisories/GHSA-673q-mjm6-r5xr) and the [16.4.1 release](https://github.com/vercel/next.js/releases/tag/v16.4.1).
+
+| Release line | Affected (reported) | Fixed in |
+| --- | --- | --- |
+| Next.js 16.0 to 16.4 | 16.0.0 to 16.4.0 | 16.4.1 |
+
+The embedded snapshot was verified **2026-10-23** against the maintainer advisory. No CVE identifier was assigned in the advisory at verification time.
+
+This checker classifies only plain exact versions on the verified 16.0–16.4 release lines. Earlier major versions, prereleases, vendor-qualified versions, and future 16.5+ lines remain `unknown`. It does not establish whether a reported build was released or whether a vendor backport is present.
+
+### Requirements
+
+- Python 3.10 or later on Windows, macOS, or Linux, using only the standard library.
+- Either the standalone `next_cache_rce_check.py` file or a clone of this repository.
+- A local project copy you are authorized to read, or a separately obtained Next.js version string. Paths are local; URLs are not inputs.
+
+No Node.js, package manager, network connection, or third-party package is needed.
+
+### Usage
 
 Supply a project directory, at least one `--next-version`, or both. There is no implicit scan of the current directory. `--help` lists all arguments and `--version` prints the tool version.
 
@@ -109,7 +126,7 @@ Report destinations must be outside the assessed project directory, including wh
 
 Source evidence is attached only to the direct `node_modules/next` instance; nested copies have their own version results.
 
-## Interpreting results
+### Interpreting results
 
 | Result emitted by this CLI | Meaning |
 | --- | --- |
@@ -121,7 +138,7 @@ Every result retains `exploitability: not_tested`. This lexical scanner emits so
 
 The canonical [contract](docs/CONTRACT.md) reserves additional statuses for checkers with stronger evidence; this CLI does not emit them. A reported fixed version is not a verified deployed patch.
 
-## Reports and output
+### Reports and output
 
 JSON is the canonical report. CSV and HTML render the same results, completeness, provenance, and evidence, so CSV and JSON suit spreadsheets and pipelines. `--format html` produces a single self-contained, script-free file with your logo, a completeness summary, and every result with its evidence. It follows the reader's light or dark theme and prints cleanly. Use `--brand "Your Company"` and `--logo path/to/logo.png` to brand it for your own organization.
 
@@ -145,7 +162,7 @@ Run envelopes retain the UTC generation time, the actual standalone executable S
 - Relative filenames and caller-provided asset labels can still identify a project; review reports before sharing, and keep real reports outside this repository.
 - Existing report files are preserved unless `--force` is supplied, and report destinations outside the project tree are required either way.
 
-## Exit codes and incomplete coverage
+### Exit codes and incomplete coverage
 
 - **Exit 0:** report completed; by default this does not assert a safe result.
 - **Exit 1:** `--fail-on-finding` or `--fail-on-unknown` matched a completed report.
@@ -156,13 +173,13 @@ Incomplete coverage takes precedence over policy exit 1. Source-only gaps can co
 
 Operational failures and incomplete coverage are not assessment results; only `potentially_affected`, `fixed_version_reported`, and `unknown` are.
 
-## Limitations and bounds
+### Limitations and bounds
 
 Limits include 4 MiB per JSON file, 1 MiB per source file, 16 MiB total read bytes, 500 source files, 10,000 directory/lockfile entries, and 20 directory or dependency levels. Symlinks, special files, malformed inputs, and reached limits are explicit incomplete-coverage conditions. See the [reference](docs/REFERENCE.md) for full bounds and syntax limitations.
 
 Run from a stable copy of each application root. The scanner's symlink checks do not provide full isolation from a directory that an adversary changes concurrently (see the [security policy](SECURITY.md)).
 
-## Documentation
+### Documentation
 
 - [CLI reference](docs/REFERENCE.md): options, bounds, and syntax limits
 - [Assessment methodology](docs/METHODOLOGY.md): how each version and source candidate is classified
@@ -170,7 +187,7 @@ Run from a stable copy of each application root. The scanner's symlink checks do
 - [Synthetic example](examples/README.md) and [example HTML report](docs/example-report.html)
 - [Contributing](CONTRIBUTING.md) · [Security policy](SECURITY.md) · [Changelog](CHANGELOG.md)
 
-## Development and provenance
+### Development and provenance
 
 ```sh
 python tools/build.py
@@ -185,7 +202,20 @@ The generated executable embeds `vendor/common.py`, `src/checker.py`, and the re
 
 Dual licensed: GNU [AGPL-3.0](LICENSE), or a separate commercial license from CompleteTech LLC for terms that do not fit the AGPL model. See [LICENSING.md](LICENSING.md); this repository does not grant a commercial license or state pricing. The CompleteTech LLC name and logo are covered by neither license; see [BRAND_ASSETS.md](BRAND_ASSETS.md). Contributions follow [CONTRIBUTING.md](CONTRIBUTING.md).
 
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
+<!-- showcase:footer:start -->
 <p align="center">
-  <a href="https://complete.tech"><img src="assets/logo.png" alt="CompleteTech LLC" width="160"></a><br>
-  <sub>Built by <a href="https://complete.tech">CompleteTech LLC</a> · Innovation at Every Integration</sub>
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
 </p>
+<!-- showcase:footer:end -->
