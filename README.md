@@ -24,6 +24,9 @@
 
 ---
 
+<img src="https://img.shields.io/badge/python-3.10%2B-1E3A8A" alt="Python 3.10+">
+<img src="https://img.shields.io/badge/dependencies-none-067647" alt="No dependencies">
+
 <h1 align="center">next-cache-rce-check</h1>
 
 <p align="center">
