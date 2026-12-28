@@ -1,0 +1,5 @@
+for: CompleteTech-Security/nextjs-use-cache-rce-check
+subtitle: Next.js use cache typed-array code execution
+chips:
+  key:
+  - Fixed in 16.4.1

@@ -1,0 +1,151 @@
+{
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "evidence": {
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "inputs": {
+   "description": "Check Next.js versions for GHSA-673q-mjm6-r5xr (use cache RCE) offline, with CompleteTech LLC reports.",
+   "icon_sha256": "8e9020a725a3b0b435028a2eb8c0e48b99d2998fcfb66861e06bc872b9e058d0",
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "override_sha256": "958c5b5f38b22ff8a6b94788b030f768bbb5473a98447f9932531ea03d6c2987",
+   "owner": "CompleteTech-Security",
+   "repo": "nextjs-use-cache-rce-check",
+   "topics": [
+    "cli",
+    "evidence-based",
+    "ghsa-673q-mjm6-r5xr",
+    "html-report",
+    "nextjs",
+    "offline",
+    "python",
+    "security",
+    "security-audit",
+    "security-tools"
+   ],
+   "type": "security-check",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "d74e6f1f1256952dae0f6b2f3c329f39b4ab600340d4b7c8db7b33c8c1ed1c1b"
+   },
+   "docs/images/banner.png": {
+    "sha256": "5d3acf52cb15477ae4459d6d930f8396f39ef80bcb0c84d2b2706d17d6f34986"
+   },
+   "docs/images/card.svg": {
+    "sha256": "f4f33a177af2281652ad52ebf90a31c3d11206446575ffe588f4dde82b1604b4"
+   },
+   "docs/images/report-light.png": {
+    "sha256": "6424c077d37bb453c0bc548bb850720a5e0dc76dfa075a65e3db34782a415a8b"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "b887ec5932ccd3643d51dd555c2d4eb655d1387cebe4f27c97c13ca33fb4ff16",
+ "inputs": {
+  "description": "Check Next.js versions for GHSA-673q-mjm6-r5xr (use cache RCE) offline, with CompleteTech LLC reports.",
+  "icon_sha256": "8e9020a725a3b0b435028a2eb8c0e48b99d2998fcfb66861e06bc872b9e058d0",
+  "language": "Python",
+  "license": "AGPL-3.0",
+  "override_sha256": "958c5b5f38b22ff8a6b94788b030f768bbb5473a98447f9932531ea03d6c2987",
+  "owner": "CompleteTech-Security",
+  "repo": "nextjs-use-cache-rce-check",
+  "topics": [
+   "cli",
+   "evidence-based",
+   "ghsa-673q-mjm6-r5xr",
+   "html-report",
+   "nextjs",
+   "offline",
+   "python",
+   "security",
+   "security-audit",
+   "security-tools"
+  ],
+  "type": "security-check",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 171854,
+   "chips": [
+    {
+     "box": [
+      520,
+      238.6,
+      150.9,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "Fixed in 16.4.1"
+    },
+    {
+     "box": [
+      682.9,
+      238.6,
+      96.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "meta",
+     "text": "Python"
+    },
+    {
+     "box": [
+      791.0,
+      238.6,
+      254.3,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "AGPL-3.0 or commercial"
+    }
+   ],
+   "fingerprint": "b887ec5932ccd3643d51dd555c2d4eb655d1387cebe4f27c97c13ca33fb4ff16",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1431492496,
+   "scale": 2,
+   "sha256": "5d3acf52cb15477ae4459d6d930f8396f39ef80bcb0c84d2b2706d17d6f34986"
+  },
+  "card.svg": {
+   "bytes": 26852,
+   "fingerprint": "b887ec5932ccd3643d51dd555c2d4eb655d1387cebe4f27c97c13ca33fb4ff16",
+   "repository_id": 1431492496,
+   "sha256": "f4f33a177af2281652ad52ebf90a31c3d11206446575ffe588f4dde82b1604b4"
+  }
+ },
+ "provenance": {
+  "fingerprint": "b887ec5932ccd3643d51dd555c2d4eb655d1387cebe4f27c97c13ca33fb4ff16",
+  "first_run_at": "2026-12-28T23:03:16Z",
+  "last_changed_at": "2026-12-28T23:03:16Z",
+  "last_run_at": "2026-12-28T23:03:16Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/images/card.svg",
+   "docs/images/report-light.png"
+  ],
+  "target": {
+   "id": "CompleteTech-Security/nextjs-use-cache-rce-check",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
